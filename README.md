@@ -1,6 +1,8 @@
 # 👗 Open Fashion
 
-A clean and minimal **Flutter e-commerce app** for a fashion brand, featuring a full shopping flow from browsing products to placing an order.
+A clean and minimal Flutter e-commerce app for a fashion brand — built with a modern monochrome aesthetic and a smooth shopping experience from browsing to checkout.
+
+> **Topics:** `flutter` `dart` `ecommerce` `fashion` `mobile-app` `ui` `material-design`
 
 ---
 
